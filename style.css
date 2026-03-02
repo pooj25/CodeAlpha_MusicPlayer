@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.player {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(20px);
+    padding: 30px;
+    border-radius: 20px;
+    width: 350px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.controls button {
+    font-size: 20px;
+    margin: 10px;
+    padding: 12px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    background: white;
+    transition: 0.3s;
+}
+
+.controls button:hover {
+    background: #ddd;
+    transform: scale(1.1);
+}
+
+input[type="range"] {
+    width: 100%;
+}
+
+.time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.playlist {
+    margin-top: 15px;
+    text-align: left;
+}
+
+.playlist div {
+    padding: 6px;
+    cursor: pointer;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.playlist div:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* Equalizer */
+.equalizer {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+}
+
+.equalizer span {
+    width: 6px;
+    height: 10px;
+    margin: 0 4px;
+    background: white;
+}
+
+/* Animation only when playing */
+.playing span {
+animation: bounce 1.2s ease-in-out infinite alternate;}
+
+.playing span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+.playing span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes bounce {
+    from { height: 12px; }
+    to { height: 22px; }
+}
